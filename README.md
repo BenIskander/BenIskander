@@ -23,9 +23,9 @@ This Python and SQLite tool compares a sheet register with a page inventory from
 A space in a Rust attribute caused the parser to skip an error code. The duplicate check then passed because it saw only one of two matching values. The [patch and regression test](https://github.com/BenIskander/codepact-core/commit/d511bb9af3d44a8bf497769840c49da1b1385dc5) restore the missing entry. The [before-and-after study](https://github.com/BenIskander/engineering-lab/tree/main/2026-12-15-codepact) shows the warning on the correct line.
 
 <!-- fork-diary:start -->
-## [Fork Diary](https://github.com/BenIskander/fork-diary) · Developer journal
+### [Fork Diary](https://github.com/BenIskander/fork-diary#journal)
 
-I write about bugs from the first symptom to the test that catches them. Start with [why zero retries became three](https://github.com/BenIskander/fork-diary/blob/main/EXAMPLE.md), run the [four JavaScript test cases](https://github.com/BenIskander/fork-diary/blob/main/examples/retries.cjs), or browse the [journal](https://github.com/BenIskander/fork-diary#journal).
+I share small, tested changes to open-source software. [See why a decimal reading can pass a tolerance check in one direction and fail in the other.](https://github.com/BenIskander/fork-diary/blob/main/entries/001-decimal-close-to.md)
 <!-- fork-diary:end -->
 
 ## Work with me
