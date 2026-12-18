@@ -25,7 +25,7 @@ A space in a Rust attribute caused the parser to skip an error code. The duplica
 <!-- fork-diary:start -->
 ### [Fork Diary](https://github.com/BenIskander/fork-diary#journal)
 
-I share small, tested changes to open-source software. [See why a decimal reading can pass a tolerance check in one direction and fail in the other.](https://github.com/BenIskander/fork-diary/blob/main/entries/001-decimal-close-to.md)
+I share small, tested changes to open-source software. [See how a CSV preview can look right and still skip the next row.](https://github.com/BenIskander/fork-diary/blob/main/entries/002-csv-preview-cursor.md)
 <!-- fork-diary:end -->
 
 ## Work with me
