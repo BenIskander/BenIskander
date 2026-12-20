@@ -25,7 +25,7 @@ A space in a Rust attribute caused the parser to skip an error code. The duplica
 <!-- fork-diary:start -->
 ### [Fork Diary](https://github.com/BenIskander/fork-diary#journal)
 
-I share small, tested changes to open-source software. [Why can two positive rates average to zero?](https://github.com/BenIskander/fork-diary/blob/main/entries/003-harmonic-mean-overflow.md)
+I share small, tested changes to open-source software. [Why does 7 p.m. come back as 7 a.m. in Egyptian Arabic?](https://github.com/BenIskander/fork-diary/blob/main/entries/004-egyptian-evening-hours.md)
 <!-- fork-diary:end -->
 
 ## Work with me
