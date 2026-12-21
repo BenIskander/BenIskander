@@ -37,7 +37,7 @@ A space in a Rust attribute caused the parser to skip an error code. The duplica
 <!-- fork-diary:start -->
 ### [Fork Diary](https://github.com/BenIskander/fork-diary#journal)
 
-I share small, tested changes to open-source software. [Why does 7 p.m. come back as 7 a.m. in Egyptian Arabic?](https://github.com/BenIskander/fork-diary/blob/main/entries/004-egyptian-evening-hours.md)
+I share small, tested changes to open-source software. [Why does a tiny negative number print as -0?](https://github.com/BenIskander/fork-diary/blob/main/entries/005-tiny-negatives.md)
 <!-- fork-diary:end -->
 
 ## Work with me
