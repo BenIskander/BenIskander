@@ -37,7 +37,7 @@ A space in a Rust attribute caused the parser to skip an error code. The duplica
 <!-- fork-diary:start -->
 ### [Fork Diary](https://github.com/BenIskander/fork-diary#journal)
 
-I share small, tested changes to open-source software. [Why does a tiny negative number print as -0?](https://github.com/BenIskander/fork-diary/blob/main/entries/005-tiny-negatives.md)
+I share small, tested changes to open-source software. [Why does Turf say a point with ID 0 has no ID?](https://github.com/BenIskander/fork-diary/blob/main/entries/006-zero-feature-id.md)
 <!-- fork-diary:end -->
 
 ## Work with me
