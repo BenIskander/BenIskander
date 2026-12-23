@@ -37,7 +37,7 @@ A space in a Rust attribute caused the parser to skip an error code. The duplica
 <!-- fork-diary:start -->
 ### [Fork Diary](https://github.com/BenIskander/fork-diary#journal)
 
-I share small, tested changes to open-source software. [Why does Turf say a point with ID 0 has no ID?](https://github.com/BenIskander/fork-diary/blob/main/entries/006-zero-feature-id.md)
+I share small, tested changes to open-source software. [Why does a point disappear from a map filter near 180°?](https://github.com/BenIskander/fork-diary/blob/main/entries/007-longitude-wrap.md)
 <!-- fork-diary:end -->
 
 ## Work with me
