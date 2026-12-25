@@ -37,7 +37,7 @@ A space in a Rust attribute caused the parser to skip an error code. The duplica
 <!-- fork-diary:start -->
 ### [Fork Diary](https://github.com/BenIskander/fork-diary#journal)
 
-I share small, tested changes to open-source software. [Why does an empty rectangle still overlap a floor plan?](https://github.com/BenIskander/fork-diary/blob/main/entries/008-empty-box-overlap.md)
+I share small, tested changes to open-source software. [Why does a blank CSV cell contain JavaScript?](https://github.com/BenIskander/fork-diary/blob/main/entries/009-missing-csv-field.md)
 <!-- fork-diary:end -->
 
 ## Work with me
