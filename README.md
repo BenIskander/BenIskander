@@ -37,7 +37,7 @@ A space in a Rust attribute caused the parser to skip an error code. The duplica
 <!-- fork-diary:start -->
 ### [Fork Diary](https://github.com/BenIskander/fork-diary#journal)
 
-I share small, tested changes to open-source software. [Why does a route end with an earlier reading?](https://github.com/BenIskander/fork-diary/blob/main/entries/010-line-endpoint.md)
+I share small, tested changes to open-source software. [Why does a missing reading change from two dots to one?](https://github.com/BenIskander/fork-diary/blob/main/entries/011-missing-labels.md)
 <!-- fork-diary:end -->
 
 ## Work with me
