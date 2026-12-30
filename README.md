@@ -37,7 +37,7 @@ A space in a Rust attribute caused the parser to skip an error code. The duplica
 <!-- fork-diary:start -->
 ### [Fork Diary](https://github.com/BenIskander/fork-diary#journal)
 
-I share small, tested changes to open-source software. [Why do two valid map corners produce NaN?](https://github.com/BenIskander/fork-diary/blob/main/entries/013-object-corners.md)
+I share small, tested changes to open-source software. [Why do two crossings disappear when a polygon closes?](https://github.com/BenIskander/fork-diary/blob/main/entries/016-repeated-vertices.md)
 <!-- fork-diary:end -->
 
 ## Work with me
