@@ -37,7 +37,7 @@ A space in a Rust attribute caused the parser to skip an error code. The duplica
 <!-- fork-diary:start -->
 ### [Fork Diary](https://github.com/BenIskander/fork-diary#journal)
 
-I share small, tested changes to open-source software. [Why does −150,000 round to almost −200,000?](https://github.com/BenIskander/fork-diary/blob/main/entries/018-negative-precision.md)
+I share small, tested changes to open-source software. [Why does an invisible circle still register a hit?](https://github.com/BenIskander/fork-diary/blob/main/entries/019-invisible-circle.md)
 <!-- fork-diary:end -->
 
 ## Work with me
